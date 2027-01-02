@@ -48,5 +48,5 @@ jobs:
       - name: Run goreleaser check
         uses: goreleaser/goreleaser-action@v7.3.0
         with:
-          version: latest
+          version: "~> v2"
           args: check
