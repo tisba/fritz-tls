@@ -5,10 +5,7 @@
 
 This is a little pet project to install TLS certificates into your [FRITZ!Box](https://en.wikipedia.org/wiki/Fritz!Box). I use [Let’s Encrypt](https://letsencrypt.org/) to get free certificates and I got tired using this tedious process to update the certs all the time. So I started to poke at my FRITZ!Box Fon WLAN 7390 and now it is automated!
 
-Although it should work with other versions as well, it is only tested with:
-
-* FRITZ!Box Fon WLAN 7530 (FRITZ!OS: 8.21)
-* FRITZ!Box 7490 (FRITZ!OS: 07.57)
+Although it should work with other versions as well, it is only tested with: FRITZ!Box Fon WLAN 7530 (FRITZ!OS: 8.26).
 
 In case you want to know how to do that manually, take a look at AVM's knowledge base articles:
 
